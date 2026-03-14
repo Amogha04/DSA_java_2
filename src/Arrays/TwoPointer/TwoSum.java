@@ -38,7 +38,7 @@ public class TwoSum {
     }
 }
 //Time  : O(n)
-//Space : O(1)
+//Space : O(n)
 
 /* Similar pattern in :
 Two Sum II
