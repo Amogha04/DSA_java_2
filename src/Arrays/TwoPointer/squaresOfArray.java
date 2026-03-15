@@ -36,12 +36,11 @@ public class squaresOfArray {
             if(nums[left] * nums[left] < nums[right] * nums[right]){
                 result[i] = nums[right] * nums[right];
                 right--;
-                i--;
             }else {
                 result[i] = nums[left] * nums[left];
                 left++;
-                i--;
             }
+            i--;
         }
         return result;
     }
